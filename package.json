@@ -5,6 +5,10 @@
   "license": "MIT",
   "author": "itseasy21",
   "homepage": "https://github.com/itseasy21/mcp-knowledge-graph",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itseasy21/mcp-knowledge-graph.git"
+  },
   "bugs": "https://github.com/itseasy21/mcp-knowledge-graph/issues",
   "type": "module",
   "bin": "./dist/index.js",
